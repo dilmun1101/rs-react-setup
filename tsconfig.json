@@ -16,6 +16,7 @@
 
     /* Linting / strictness */
     "strict": true,
+    "noImplicitAny": true,
     "noUnusedLocals": true,
     "noUnusedParameters": true,
     "erasableSyntaxOnly": true,
@@ -23,7 +24,12 @@
     "noUncheckedSideEffectImports": true,
 
     /* Types available in tests + Vite config */
-    "types": ["vite/client", "vitest/globals", "@testing-library/jest-dom"]
+    "types": ["vite/client", "vitest/globals", "@testing-library/jest-dom"],
+
+    /* Alias */
+    "paths": {
+      "@/*": ["./src/*"]
+    }
   },
   "include": ["src", "vitest.setup.ts", "vite.config.ts"]
 }
